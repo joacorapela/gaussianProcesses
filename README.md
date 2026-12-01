@@ -1,1 +1,1 @@
-Sparse Variational Gaussian Process Factor Analysis code [![Build Status](https://travis-ci.com/joacorapela/gaussianProcesses.svg?branch=master)](https://travis-ci.com/joacorapela/gaussianProcesses)
+Python code for learning Gaussian processes from [Ramussen and Williams, 2006](https://gaussianprocess.org/gpml/chapters/RW.pdf).
